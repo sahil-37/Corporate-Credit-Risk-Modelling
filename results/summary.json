@@ -1,0 +1,125 @@
+{
+  "companies_scored": 90,
+  "not_scored_insufficient_data": [
+    "PCAR"
+  ],
+  "fiscal_year_ends": [
+    "2025-11-28",
+    "2026-11-01"
+  ],
+  "snapshot_date": "2026-12-19",
+  "tier_counts": {
+    "Weaker": 29,
+    "Adequate": 22,
+    "Strong": 20,
+    "Weakest": 19
+  },
+  "segment_counts": {
+    "Net-cash compounders": 11,
+    "Profitable, low leverage": 30,
+    "Leveraged, cash-generative": 41,
+    "Loss-making": 8
+  },
+  "spearman_score_vs_altman_z2": 0.813,
+  "spearman_score_vs_prior_year": 0.855,
+  "companies_in_prior_year_check": 89,
+  "chosen_k": 4,
+  "k_selection": [
+    {
+      "k": 2,
+      "inertia": 498.485,
+      "silhouette": 0.344,
+      "stability_ari": 0.787
+    },
+    {
+      "k": 3,
+      "inertia": 394.565,
+      "silhouette": 0.331,
+      "stability_ari": 0.561
+    },
+    {
+      "k": 4,
+      "inertia": 310.384,
+      "silhouette": 0.308,
+      "stability_ari": 0.881
+    },
+    {
+      "k": 5,
+      "inertia": 274.531,
+      "silhouette": 0.291,
+      "stability_ari": 0.747
+    },
+    {
+      "k": 6,
+      "inertia": 251.694,
+      "silhouette": 0.294,
+      "stability_ari": 0.633
+    },
+    {
+      "k": 7,
+      "inertia": 231.163,
+      "silhouette": 0.275,
+      "stability_ari": 0.604
+    },
+    {
+      "k": 8,
+      "inertia": 210.94,
+      "silhouette": 0.231,
+      "stability_ari": 0.531
+    }
+  ],
+  "weakest_5": [
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "score": 8.4
+    },
+    {
+      "ticker": "XEL",
+      "company": "Xcel Energy",
+      "score": 13.7
+    },
+    {
+      "ticker": "EXC",
+      "company": "Exelon",
+      "score": 16.4
+    },
+    {
+      "ticker": "AEP",
+      "company": "American Electric Power",
+      "score": 16.5
+    },
+    {
+      "ticker": "MDLZ",
+      "company": "Mondelez International",
+      "score": 17.9
+    }
+  ],
+  "strongest_5": [
+    {
+      "ticker": "CPRT",
+      "company": "Copart",
+      "score": 92.1
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "score": 90.7
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies",
+      "score": 88.7
+    },
+    {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "score": 88.6
+    },
+    {
+      "ticker": "MPWR",
+      "company": "Monolithic Power Systems",
+      "score": 88.1
+    }
+  ]
+}
